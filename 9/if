@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Страница IF</title>
+</head>
+<body>
+    <h1>Вы перешли на страницу IF</h1>
+    
+    <!-- Ссылка для возврата обратно -->
+    <a href="hello.html">Вернуться назад на Hello</a>
+</body>
+</html>
