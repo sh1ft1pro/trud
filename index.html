@@ -2,15 +2,56 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Страница Hello</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            line-height: 1.5;
+        }
+        table {
+            width: 100%;
+            max-width: 600px;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #cccccc;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        th {
+            background-color: #f4f4f4;
+        }
+        .nav-link {
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+    </style>
 </head>
 <body>
-    <h1>Привет! Это главная страница</h1>
-    
-    <!-- Ссылка заходит в папку 9 и открывает if.html -->
-    <a href="9/if.html">Перейти на страницу IF</a>
 
-    <table></table>
+    <h1>Привет! Это главная страница</h1>
+
+    <!-- Ссылка заходит в папку 9 и открывает if.html -->
+    <a class="nav-link" href="./9/if.html">Перейти на страницу IF</a>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Дата</th>
+                <th>Результат работы</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>14.12.2026</td>
+                <!-- Атрибут download заставляет браузер сразу скачать файл -->
+                <td><a href="./files/report.xlsx" download>Скачать отчёт (Excel)</a></td>
+            </tr>
+        </tbody>
+    </table>
 
 </body>
 </html>
