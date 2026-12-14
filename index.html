@@ -14,7 +14,7 @@
             width: 100%;
             max-width: 600px;
             border-collapse: collapse;
-            margin-top: 20px;
+            margin-top: 25px;
         }
         th, td {
             border: 1px solid #cccccc;
@@ -24,9 +24,18 @@
         th {
             background-color: #f4f4f4;
         }
-        .nav-link {
+        /* Оформление ссылки в виде кнопки */
+        .btn-open {
             display: inline-block;
-            margin-bottom: 10px;
+            padding: 10px 18px;
+            background-color: #2ea44f;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+        .btn-open:hover {
+            background-color: #2c974b;
         }
     </style>
 </head>
@@ -34,8 +43,8 @@
 
     <h1>Привет! Это главная страница</h1>
 
-    <!-- Ссылка заходит в папку 9 и открывает if.html -->
-    <a class="nav-link" href="./9/if.html">Перейти на страницу IF</a>
+    <!-- Кнопка заходит в папку 9 и открывает файл if.html -->
+    <a class="btn-open" href="./9/if.html">Открыть файл IF (папка 9)</a>
 
     <table>
         <thead>
@@ -45,11 +54,18 @@
             </tr>
         </thead>
         <tbody>
+            <!-- Первое решение -->
             <tr>
                 <td>14.12.2026</td>
-                <!-- Атрибут download заставляет браузер сразу скачать файл -->
-                <td><a href="./files/report.xlsx" download>Скачать отчёт (Excel)</a></td>
+                <td><a href="./Решение.xlsx" download>Скачать Решение.xlsx</a></td>
             </tr>
+
+            <!-- Заготовка для следующих решений:
+            <tr>
+                <td>15.12.2026</td>
+                <td><a href="./Решение_2.xlsx" download>Скачать Решение_2.xlsx</a></td>
+            </tr>
+            -->
         </tbody>
     </table>
 
